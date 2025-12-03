@@ -1,0 +1,51 @@
+.spotify-slider {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+.spotify-items {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 10px;
+  scrollbar-width: none; /* Firefox */
+}
+
+.spotify-items::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+
+.spotify-card {
+  flex: 0 0 25%; /* 4 cards per row */
+  aspect-ratio: 1 / 1; /* make square */
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  background: #000; /* placeholder background for iframe */
+}
+
+.spotify-card iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.spotify-prev,
+.spotify-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  z-index: 10;
+}
+
+.spotify-prev { left: 10px; }
+.spotify-next { right: 10px; }

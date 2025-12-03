@@ -1,0 +1,12 @@
+slider:
+  css:
+    theme:
+      https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css: {}
+      https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css: {}
+      css/spotify_embed.css: {}
+  js:
+    https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js: {}
+    js/spotify_slider.js: {}
+  dependencies:
+    - core/jquery
+    - core/once

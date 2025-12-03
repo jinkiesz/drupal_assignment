@@ -1,0 +1,23 @@
+<?php
+
+/**
+ * @file
+ * Theme hooks for the Spotify Embed module.
+ */
+
+/**
+ * Implements hook_theme().
+ */
+function spotify_embed_theme($existing, $type, $theme, $path) {
+  return [
+    'spotify_embed' => [
+      'variables' => [
+        'items' => [],
+        'type' => 'playlist',
+      ],
+      'template' => 'spotify-embed',
+    ],
+  ];
+}
+
+

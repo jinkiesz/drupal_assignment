@@ -1,0 +1,12 @@
+name: Spotify Embed
+type: module
+description: Embed Spotify Playlists and Podcasts with block configuration.
+core_version_requirement: ^10 || ^11
+package: Custom
+dependencies:
+  - block
+
+# Information added by Drupal.org packaging script on 2025-08-23
+version: '1.0.x-dev'
+project: 'spotify_embed'
+datestamp: 1755944768
